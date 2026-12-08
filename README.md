@@ -123,5 +123,5 @@ O notebook lê `data/biodiesel-materia-prima.csv` e grava os gráficos e mapas e
 
 ## 🔗 Projetos relacionados
 
-- [unsupervised-learning-clustering](https://github.com/bavsvalle/unsupervised-learning-clustering): clusterização hierárquica e K-means aplicados aos mesmos dados.
+- [unsupervised-learning-biodiesel-clustering](https://github.com/bavsvalle/unsupervised-learning-biodiesel-clustering): clusterização hierárquica e K-means aplicados aos mesmos dados.
 - [supervised-learning-biodiesel-regressao](https://github.com/bavsvalle/supervised-learning-biodiesel-regressao): regressão linear múltipla sobre os mesmos dados.
